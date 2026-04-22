@@ -1,0 +1,130 @@
+.dashboard-wrapper {
+  padding: 40px 60px;
+  font-family: "Poppins", sans-serif;
+  background: #f9f9fb;
+  min-height: 100vh;
+}
+
+.dashboard-header h2 {
+  color: #4a2ed6;
+  font-weight: 700;
+  font-size: 28px;
+}
+
+.dashboard-header p {
+  margin-bottom: 20px;
+}
+
+.add-card {
+  border: 2px dashed #ccc;
+  width: 240px;
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #4a2ed6;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 20px;
+}
+
+.add-card:hover {
+  border-color: #4a2ed6;
+  background-color: #f5f3ff;
+}
+
+.add-icon {
+  font-size: 40px;
+  margin-bottom: 5px;
+}
+
+.section-title {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+.interview-card {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  width: 300px;
+}
+
+.interview-card h4 {
+  color: #4a2ed6;
+  font-weight: 700;
+}
+
+.card-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.feedback-btn {
+  background: white;
+  border: 1px solid #4a2ed6;
+  color: #4a2ed6;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.start-btn {
+  background: #4a2ed6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 400px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.cancel-btn {
+  background: white;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.no-results {
+  color: gray;
+}
